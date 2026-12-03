@@ -10,7 +10,7 @@ import {
 } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
 import { useFavoritosStore } from "@/stores/useFavoritos";
-import { Heart, Router } from "@lucide/vue";
+import { Heart } from "@lucide/vue";
 import { storeToRefs } from "pinia";
 import { ref } from "vue";
 import { useRouter } from "vue-router";
@@ -58,6 +58,10 @@ Aprendiendo a crear aplicaciones web
 
 </p>
     <div class="scale-z-10">
+
+      <Button variant="domus" class="mr-2">
+        <RouterLink to="/canvas">Canvas</RouterLink>
+      </Button>
 
        <Dialog
         :open="dialogApertaEst"
